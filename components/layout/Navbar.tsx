@@ -1,11 +1,11 @@
 "use client";
 
 import { Button } from "@/components/ui/Button";
+import { SiteLogo } from "@/components/layout/SiteLogo";
 import { ThemeToggle } from "@/components/layout/ThemeToggle";
-import { navLinks, siteConfig } from "@/lib/data/site";
+import { navLinks } from "@/lib/data/site";
 import { cn } from "@/lib/utils";
 import { Menu, X } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -43,24 +43,7 @@ export function Navbar() {
       )}
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3 sm:px-6 lg:px-8">
-        <Link
-          href="/"
-          className="flex items-center gap-2"
-          aria-label={`${siteConfig.name} home`}
-          onClick={closeMenu}
-        >
-          <Image
-            src="/images/logo.svg"
-            alt=""
-            width={36}
-            height={36}
-            className="h-9 w-9 rounded-full object-cover"
-            priority
-          />
-          <span className="text-sm font-bold tracking-tight text-foreground sm:text-base">
-            {siteConfig.name}
-          </span>
-        </Link>
+        <SiteLogo priority onClick={closeMenu} />
 
         <nav className="hidden items-center gap-1 xl:flex" aria-label="Primary">
           {navLinks.map((link) => {

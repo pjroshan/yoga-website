@@ -39,10 +39,11 @@ export default function AboutPage() {
           <FadeIn>
             <div className="relative aspect-[4/5] overflow-hidden rounded-3xl border border-border shadow-[var(--shadow-soft)]">
               <Image
+                key={photos.about}
                 src={photos.about}
                 alt={`Portrait of ${siteConfig.owner.name}`}
                 fill
-                className="object-cover object-top"
+                className="object-cover object-[center_15%]"
                 sizes="(max-width:1024px) 100vw, 50vw"
                 priority
               />

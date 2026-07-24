@@ -34,10 +34,12 @@ export default function HomePage() {
           <FadeIn>
             <div className="relative mx-auto aspect-[4/5] w-full max-w-md overflow-hidden rounded-3xl border border-border shadow-[var(--shadow-soft)]">
               <Image
+                key={photos.about}
                 src={photos.about}
                 alt={`Portrait of ${siteConfig.owner.name}`}
                 fill
-                className="object-cover object-top"
+                priority
+                className="object-cover object-[center_15%]"
                 sizes="(max-width:1024px) 100vw, 40vw"
               />
             </div>

@@ -8,7 +8,8 @@ const u = (id: string, w = 1200) =>
 
 export const photos = {
   hero: u("photo-1544367567-0f2fcb009e0b", 1920),
-  about: "/images/dr-harsha-mohan.jpg",
+  about: "/images/dr-harsha-mohan-portrait.jpg",
+  logo: "/images/logo.jpg",
   map: u("photo-1524661135-423995f22d0b", 1200),
   og: u("photo-1506126613408-eca07ce68773", 1200),
 

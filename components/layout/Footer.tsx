@@ -1,8 +1,8 @@
 import { NewsletterForm } from "@/components/forms/NewsletterForm";
-import { navLinks, siteConfig } from "@/lib/data/site";
+import { SiteLogo } from "@/components/layout/SiteLogo";
 import { InstagramIcon, YoutubeIcon } from "@/components/shared/SocialIcons";
+import { navLinks, siteConfig } from "@/lib/data/site";
 import { Mail, Phone } from "lucide-react";
-import Image from "next/image";
 import Link from "next/link";
 
 export function Footer() {
@@ -12,16 +12,7 @@ export function Footer() {
     <footer className="border-t border-border bg-surface">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-4 lg:px-8">
         <div className="space-y-4 lg:col-span-1">
-          <Link href="/" className="inline-flex items-center gap-2">
-            <Image
-              src="/images/logo.svg"
-              alt=""
-              width={36}
-              height={36}
-              className="h-9 w-9 rounded-full object-cover"
-            />
-            <span className="font-bold text-foreground">{siteConfig.name}</span>
-          </Link>
+          <SiteLogo imageClassName="h-16 w-16 sm:h-20 sm:w-20" />
           <p className="text-sm leading-relaxed text-muted">{siteConfig.tagline}</p>
           <p className="text-sm text-muted">
             {siteConfig.owner.name} · {siteConfig.owner.credentials}

@@ -124,7 +124,7 @@ export function articleJsonLd({
       name: siteConfig.name,
       logo: {
         "@type": "ImageObject",
-        url: `${siteConfig.url}/images/logo.svg`,
+        url: `${siteConfig.url}/images/logo.jpg`,
       },
     },
     mainEntityOfPage: `${siteConfig.url}${path}`,
