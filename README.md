@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Transform with Yoga
 
-## Getting Started
+Premium wellness website for **Transform with Yoga**, founded by Dr. Harsha Mohan (BAMS, MSc Yoga).
 
-First, run the development server:
+## Stack
+
+- Next.js App Router
+- TypeScript
+- Tailwind CSS v4
+- Framer Motion
+- Lucide Icons
+- next-themes (dark mode)
+- MDX blog (`content/blog`)
+- Formspree forms
+
+## Getting started
 
 ```bash
+# Use Node 20+
+nvm use 20
+
+npm install
+cp .env.example .env.local
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Environment
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Configure in `.env.local`:
 
-## Learn More
+- `NEXT_PUBLIC_SITE_URL` — canonical site URL
+- `NEXT_PUBLIC_FORMSPREE_CONTACT`
+- `NEXT_PUBLIC_FORMSPREE_BOOKING`
+- `NEXT_PUBLIC_FORMSPREE_NEWSLETTER`
 
-To learn more about Next.js, take a look at the following resources:
+Until Formspree IDs are set, forms succeed in demo mode without sending email.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Scripts
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `npm run dev` — development server
+- `npm run build` — production build
+- `npm run start` — start production server
+- `npm run lint` — ESLint
 
-## Deploy on Vercel
+## Content
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Site copy and listings: `lib/data/`
+- Blog posts: `content/blog/*.mdx`
+- Image placeholders: `public/images/`

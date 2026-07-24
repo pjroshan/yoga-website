@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="Transform with Yoga">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="100%" stop-color="#F9A8D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <circle cx="864.0" cy="176.4" r="113.39999999999999" fill="rgba(255,255,255,0.18)"/>
+  <circle cx="264.0" cy="441.0" r="75.6" fill="rgba(255,255,255,0.12)"/>
+  <text x="50%" y="50%" text-anchor="middle" fill="rgba(255,255,255,0.92)" font-family="Arial,sans-serif" font-size="54" font-weight="600">Transform with Yoga</text>
+</svg>
